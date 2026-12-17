@@ -4,7 +4,7 @@
 
 $host = "localhost:3306";
 $user = "root";
-$pass = "123123";
+$pass = "";
 $db = "test";
 
 $conn = new mysqli($host, $user, $pass, $db);
