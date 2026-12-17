@@ -1,7 +1,7 @@
 <?php
 $servername = "localhost";
 $username = "algo";
-$password = "algo";
+$password = "";
 $dbname = "algo_1";
 
 // Create connection
